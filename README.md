@@ -80,3 +80,4 @@ Definir y planificar la modernización integral de la infraestructura informáti
 |Conservación íntegra de los datos y mínima interrupción laboral| Obliga a planificar las tareas de migración fuera del horario de oficina o por fases para no paralizar la actividad de los 20 empleados ni perder información de clientes|
 |Escalabilidad futura| Impide adoptar soluciones cerradas, exigiendo que la infraestructura pueda crecer si aumenta la plantilla o el volumen de datos|
 |Ausencia de departamento informático propio|Condiciona que la solución diseñada sea fácil de mantener y esté perfectamente documentada|
+
