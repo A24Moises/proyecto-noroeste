@@ -1,9 +1,10 @@
 # Soluciones tecnológicas
 
-Propuesta para Noroeste Diseño S.L.: 20 empleados, equipos Windows 11, 2 TB de datos, servidor de cinco años, NAS de 4 TB, presupuesto máximo de 8.000 € y plazo de seis semanas. Se comparan alternativas para los requisitos de [proyecto](README.md) y [requisitos](requisitos.md). No se incluyen instalaciones.
+Propuesta para Noroeste Diseño S.L.: 
+
+20 empleados, equipos Windows 11, 2 TB de datos, servidor de cinco años, NAS de 4 TB, presupuesto máximo de 8.000 € y plazo de seis semanas. Se compararan las siguientes alternativas para los requisitos para el proyecto. No se incluyen instalaciones.
 
 ## Comparación de alternativas
-
 ### Almacenamiento centralizado
 
 | Alternativa | Funciones y requisitos | Coste, recursos y administración | Ventajas, inconvenientes y compatibilidad |
@@ -49,10 +50,6 @@ Propuesta para Noroeste Diseño S.L.: 20 empleados, equipos Windows 11, 2 TB de 
 | Acceso remoto | **OpenVPN Access Server:** VPN con MFA e integración con AD; confirmar coste según conexiones simultáneas. | RF05, RNF03 |
 | Monitorización | **Checkmk Community:** supervisar equipos/servicios y enviar alertas. | RF06 |
 
-AD DS puede gestionar los permisos de las carpetas SMB y autenticar usuarios de la VPN mediante LDAP. UrBackup protegería los datos centralizados y Checkmk supervisaría los servicios. Las soluciones pueden integrarse, pero el servidor existente debe tener recursos suficientes.
+Tomando en cuenta las necesidades de la empresa y los costes se podria concluir este uso de las tecnologias seleccionadas:
 
-## Comprobaciones antes de ejecutar
-
-- Validar hardware, discos y capacidad útil del servidor y del NAS. Los 4 TB nominales del NAS no garantizan espacio suficiente para 2 TB de datos y su retención.
-- Confirmar edición de Windows, coste de licencia y CAL, número de conexiones VPN y que el presupuesto total no supere 8.000 €.
-- Acordar retención de copias y tiempos de recuperación; valorar una copia externa o desconectada y probar restauraciones.
+AD DS puede gestionar los permisos de las carpetas SMB y autenticar usuarios de la VPN mediante LDAP. UrBackup protegería los datos centralizados y Checkmk supervisaría los servicios. Las soluciones pueden integrarse, pero el servidor debe tener recursos suficientes.
